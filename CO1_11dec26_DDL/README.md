@@ -1,1 +1,15 @@
-# MCA-MySQL-Practical-2026-27
+<img width="1920" height="1200" alt="Screenshot 2026-12-13 203728" src="https://github.com/user-attachments/assets/f8fe3196-c59e-484b-80f4-cb1f91eac4d2" />
+<img width="1920" height="1200" alt="Screenshot 2026-12-13 203653" src="https://github.com/user-attachments/assets/d8d0aa9f-2815-486c-9cbc-4153dcb52893" />
+<img width="1920" height="1200" alt="Screenshot 2026-12-13 203633" src="https://github.com/user-attachments/assets/4474afa9-130b-4f4c-a6ad-b11198f3e64e" />
+<img width="1920" height="1200" alt="Screenshot 2026-12-13 203607" src="https://github.com/user-attachments/assets/0d347574-0984-4b97-b1c1-f15a7233ed98" />
+<img width="1920" height="1200" alt="Screenshot 2026-12-13 203602" src="https://github.com/user-attachments/assets/1258495c-912f-45b4-9744-e189372f69e8" />
+<img width="1920" height="1200" alt="Screenshot 2026-12-13 202902" src="https://github.com/user-attachments/assets/864b49c0-1b78-474f-963e-458fafd41fc5" />
+<img width="1920" height="1200" alt="Screenshot 2026-12-13 202746" src="https://github.com/user-attachments/assets/07e3b382-fa88-4544-a838-d026d23777ad" />
+<img width="1920" height="1200" alt="Screenshot 2026-12-13 202657" src="https://github.com/user-attachments/assets/76d15ad9-4d21-40c9-a39b-c6f67788556b" />
+<img width="1920" height="1200" alt="Screenshot 2026-12-13 202353" src="https://github.com/user-attachments/assets/a44aef37-1653-4776-85ec-cf306459eb2b" />
+<img width="1920" height="1200" alt="Screenshot 2026-12-13 202333" src="https://github.com/user-attachments/assets/e5b33f18-884e-44a0-a785-95c25a44bc95" />
+<img width="1920" height="1200" alt="Screenshot 2026-12-13 202231" src="https://github.com/user-attachments/assets/3c342937-e373-4bf6-8cd9-2f8aa1d611e5" />
+<img width="1920" height="1200" alt="Screenshot 2026-12-13 202220" src="https://github.com/user-attachments/assets/6cf9abd7-5290-4f67-915a-a78db12cec43" />
+<img width="1920" height="1200" alt="Screenshot 2026-12-13 202210" src="https://github.com/user-attachments/assets/78ae05df-52ac-4dc5-98e3-627b5c487e8a" />
+<img width="1920" height="1200" alt="Screenshot 2026-12-13 201818" src="https://github.com/user-attachments/assets/b251a9b0-830b-4a20-bbc8-69a4551dd944" />
+<img width="1920" height="1200" alt="Screenshot 2026-12-13 201750" src="https://github.com/user-attachments/assets/fd19a24a-4700-4467-bebb-277e9a6d3922" />
